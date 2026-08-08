@@ -1,6 +1,6 @@
 # 🛒 E-Commerce Android Application
 
-A modern **E-Commerce Android Application** developed using Kotlin and Jetpack Compose as part of the **TuteDude Android Development Assignment**.
+A modern **E-Commerce Android Application** developed using Kotlin and Jetpack Compose 
 
 The application provides a complete basic e-commerce workflow where users can register and log in, browse products uploaded by users, view detailed product information, upload their own products with multiple images, and maintain a local favorites list.
 
